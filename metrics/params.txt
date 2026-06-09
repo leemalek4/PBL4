@@ -1,0 +1,4 @@
+DrFixD_rainy
+/home/nam666/SaliencyMamba/ckpts/DrFixD_rainy/salmm_v2_20260606-01:56:17/outputMat/
+/home/nam666/SaliencyMamba/datasets/DrFixD_rainy/fixdata/fixdata
+/home/nam666/SaliencyMamba/datasets/DrFixD_rainy/fixdata/test.mat
