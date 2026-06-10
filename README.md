@@ -109,4 +109,3 @@ Mở phần mềm MATLAB và thực hiện đánh giá theo cách hạy bằng G
 3. Nhấn **Run** trên thanh công cụ của MATLAB. Bảng kết quả các metrics chính thức (AUC-Judd, SIM, CC, NSS, KLD) sẽ được tính toán và in trực tiếp ra Command Window của MATLAB.
 
 ---
-*Em xin chân thành cảm ơn thầy đã dành thời gian xem và đánh giá bài báo cáo của  em!*
