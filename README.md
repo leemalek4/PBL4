@@ -109,3 +109,4 @@ Mở phần mềm MATLAB và thực hiện đánh giá theo cách hạy bằng G
 3. Nhấn **Run** trên thanh công cụ của MATLAB. Bảng kết quả các metrics chính thức (AUC-Judd, SIM, CC, NSS, KLD) sẽ được tính toán và in trực tiếp ra Command Window của MATLAB.
 
 ---
+Dự án được thực hiện trong khuôn khổ học phần PBL4 với mục đích học thuật nhằm tái hiện, tìm hiểu và đánh giá mô hình SaliencyMamba. Mọi đóng góp về kiến trúc và phương pháp thuộc về nhóm tác giả của công trình gốc.
